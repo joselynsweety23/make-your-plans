@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kawaii Study Planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Floating kawaii characters -->
+<div class="float f1">🐰</div>
+<div class="float f2">🍓</div>
+<div class="float f3">🐱</div>
+<div class="float f4">🧸</div>
+<div class="float f5">🫐</div>
+<div class="float f6">🦋</div>
+<div class="float f7">🍉</div>
+<div class="float f8">🐻</div>
+
+<h1 class="title"> Make your plans 🎀</h1>
+<div class="themeBox">
+<button onclick="setTheme('pink')">🌸</button>
+<button onclick="setTheme('dark')">🌙</button>
+<button onclick="setTheme('pastel')">🌈</button>
+<button onclick="setTheme('beige')">🧸</button>
+</div>
+
+<div class="card">
+<h3>Login</h3>
+<input id="username" placeholder="Username">
+<input id="password" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+<div id="welcome"></div>
+</div>
+
+<div class="card">
+<h3>🔥 Study Streak</h3>
+<div id="streak">0</div>
+</div>
+
+<div class="card">
+<h3>😊 Mood</h3>
+<div id="homeMood">No mood</div>
+
+<select id="moodSelect">
+<option>😊 Happy</option>
+<option>😴 Tired</option>
+<option>😰 Stressed</option>
+</select>
+
+<button onclick="saveMood()">Save Mood</button>
+</div>
+
+<div class="card">
+<h3>🐣 Study Pet</h3>
+<div id="pet">🥚</div>
+</div>
+
+<div class="card">
+<h3>🎀 Stickers</h3>
+<div id="stickers"></div>
+</div>
+
+<div class="card">
+<h3>🤖 AI Study Suggestion</h3>
+
+<input id="aiSubjects" placeholder="Enter subjects (comma separated)">
+
+<button onclick="generatePlan()">Generate Study Plan</button>
+
+<div id="aiPlan"></div>
+</div>
+<div class="card">
+<h3>Tasks</h3>
+<input id="taskInput" placeholder="Task">
+
+<select id="priority">
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select>
+
+<button onclick="addTask()">Add Task</button>
+<div id="taskList"></div>
+</div>
+
+<div class="card">
+<h3>Weekly Timetable</h3>
+<div id="table" class="grid"></div>
+</div>
+
+<div class="card">
+<h3>Study Tracker</h3>
+<input id="subject" placeholder="Subject">
+<input id="hours" type="number" placeholder="Hours">
+<button onclick="addStudy()">Add</button>
+<div id="studyList"></div>
+</div>
+
+<div class="card">
+<h3>Study Analytics</h3>
+<canvas id="chart"></canvas>
+</div>
+
+<div class="card">
+<h3>Exam Countdown</h3>
+<input id="examName" placeholder="Exam name">
+<input type="date" id="examDate">
+<button onclick="addExam()">Add</button>
+<div id="examList"></div>
+</div>
+
+<div class="card">
+<h3>Assignments</h3>
+<input id="sub" placeholder="Subject">
+<input id="assign" placeholder="Assignment">
+<input type="date" id="assignDate">
+<button onclick="addAssign()">Add</button>
+<div id="assignList"></div>
+</div>
+
+<div class="card">
+<h3>Notes</h3>
+<input id="noteSub" placeholder="Subject">
+<textarea id="noteText"></textarea>
+<button onclick="saveNote()">Save</button>
+<div id="noteList"></div>
+</div>
+
+<canvas id="confetti"></canvas>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ffd6e7,#e4dcff,#d6fff4);
+}
+
+.title{
+text-align:center;
+padding:10px;
+color:#ff69b4;
+}
+
+.card{
+background:white;
+margin:12px;
+padding:15px;
+border-radius:16px;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+input,select,textarea{
+width:100%;
+padding:8px;
+margin:6px 0;
+border-radius:10px;
+border:1px solid pink;
+}
+
+button{
+background:#ff8fc4;
+border:none;
+padding:8px;
+border-radius:10px;
+color:white;
+width:100%;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(7,1fr);
+gap:4px;
+}
+
+.cell{
+background:#fff0f7;
+padding:4px;
+border-radius:8px;
+}
+
+#stickers{
+font-size:22px;
+}
+
+#pet{
+font-size:40px;
+text-align:center;
+}
+
+/* floating kawaii */
+
+.float{
+position:fixed;
+font-size:26px;
+opacity:.9;
+pointer-events:none;
+animation:floaty 6s ease-in-out infinite;
+z-index:0;
+}
+
+/* top row */
+.f1{top:3%; left:6%;}
+.f2{top:4%; left:35%;}
+.f3{top:3%; right:8%;}
+
+/* middle */
+.f4{top:38%; left:2%;}
+.f5{top:42%; right:3%;}
+
+/* bottom */
+.f6{bottom:6%; left:12%;}
+.f7{bottom:4%; left:45%;}
+.f8{bottom:6%; right:12%;}
+
+@keyframes floaty{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+canvas{
+width:100%;
+height:200px;
+}
+
+#confetti{
+position:fixed;
+top:0;
+left:0;
+pointer-events:none;
+}
+.themeBox{
+text-align:center;
+margin:10px;
+}
+
+.themeBox button{
+width:auto;
+margin:3px;
+padding:8px 12px;
+}
+
+/* pink theme */
+.pink{
+background:linear-gradient(135deg,#ffd6e7,#ffeaf5,#fff0f8);
+}
+
+/* dark theme */
+.dark{
+background:#1e1e2f;
+color:white;
+}
+
+/* pastel */
+.pastel{
+background:linear-gradient(135deg,#d6fff4,#e4dcff,#fff5d6);
+}
+
+/* beige */
+.beige{
+background:linear-gradient(135deg,#f5e6dc,#fff8f0,#f0e6ff);
+}
